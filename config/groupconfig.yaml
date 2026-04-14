@@ -1,0 +1,10 @@
+group_name: "精英20"
+target_room_id: "xxx@chatroom"
+members:
+  - nickname: "Richard"
+    role: "Admin"
+  - nickname: "yinzhenyu"
+    role: "Developer"
+deadline_config:
+  C1: "2026-04-10"
+  C8: "2026-04-15"

@@ -1,0 +1,954 @@
+[
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-04T22:18:54",
+    "content": "[文件]C4.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C5",
+    "timestamp": "2026-04-04T22:29:47",
+    "content": "[文件]C5.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C6",
+    "timestamp": "2026-04-04T22:34:28",
+    "content": "[文件]C6.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C7",
+    "timestamp": "2026-04-04T22:40:18",
+    "content": "[文件]C7.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C8",
+    "timestamp": "2026-04-04T22:58:00",
+    "content": "[文件]C8.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-04T23:24:49",
+    "content": "[文件]C10.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-04T23:53:55",
+    "content": "这次课的方法论就是要在做中学，不断试错、反思、学习、提高。C1中发给大家的斯坦福146S课程已经有很多过时了，所以需要与时俱进，在创造价值中创造自我",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-05T19:48:57",
+    "content": "AI+X的Elite20最重要的是执行力和行动力，我们之前的C1-C7挑战（包括新增的C2A任务）是我们选拔录取的最重要考量维度，即使通过C1，C2首发提交已获得录取的两位同学也还要积极参与，来获取C8项目的参与权和相应的资源配备。希望大家抓紧时间加油提交。",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-05T22:28:53",
+    "content": "[文件]C2A-C9-V2.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-05T22:29:02",
+    "content": "[文件]C2A_群消息.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-05T22:29:12",
+    "content": "[文件]C2A-test-and-skill-demo.zip",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-05T22:49:22",
+    "content": "[文件]C2A-guide.pdf",
+    "status": "received"
+  },
+  {
+    "student": "愤怒的公牛",
+    "challenge": "C2",
+    "timestamp": "2026-04-05T23:10:09",
+    "content": "[文件]ZhangHao_C2A_提案包.zip",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C2",
+    "timestamp": "2026-04-05T23:11:12",
+    "content": "[文件]Zian_C2A.zip",
+    "status": "received"
+  },
+  {
+    "student": "德泰🇨🇳",
+    "challenge": "C2",
+    "timestamp": "2026-04-05T23:22:50",
+    "content": "[文件]LiHua_C2A_提案包.rar",
+    "status": "received"
+  },
+  {
+    "student": "肖福军Ethan",
+    "challenge": "C1",
+    "timestamp": "2026-04-05T23:35:29",
+    "content": "同学们好，近期佟博士在群内公布了很多挑战（C1-C10），请大家按各项挑战的要求尽快完成，这对能否录取进班级正式成员非常重要，就像是开放了“绿色通道”。[引用 Richard：AI+X的Elite20最重要的是执行力和行动力，我们之前的C1-C7挑战（包括新增的C2A任务）是我们选拔录取的最重要考量维度，即使通过C1，C2首发提交已获得录取的两位同学也还要积极参与，来获取C8项目的参与权和相应的资源配备。希望大家抓紧时间加油提交。]",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-06T00:05:00",
+    "content": "[文件]C2A-C9-v2.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:34:38",
+    "content": "📣 Elite20 同学们：\n\n新挑战发布——C4A：技能提交自动评审器\n\n🤔 背景\n\nC4 要求大家交技能包到群里。但现在的问题是：谁交了？交齐了吗？质量怎么样？\n\n目前靠人工一个个看——太慢了。\n\nC4A 的任务：建一个技能，自动扫描群文件夹里的 C4 提交，检查完整性，评审质量，生成报告。\n\n🎯 你要做什么\n\n把之前分享的 wechat-doc-mapper.skill（文档扫描分类器）升级改造成\"自动阅卷系统\"：\n\n扫描群文件夹 → 识别 C4 提交 → 检查五个必须文件 → 评审四条件 → 生成报告\n分四级，由浅入深：\n\n级别\t做什么\t难度\n🥉 Level 1\t文件采集 + 按作者分组\t入门（改造 wechat-doc-mapper）\n🥈 Level 2\t+ 完整性检查（五个文件齐不齐）\t进阶\n🥇 Level 3\t+ 质量评审（四条件打分）\t核心创新\n💎 Level 4\t+ 班级报告 + 排名 + 趋势追踪\t完整系统\n不需要全部完成。 每一级都是独立成果，越深分越高。\n\n⚠️ 关键：文件怎么从群里下载？\n\n这一步留给你自己解决。 可以手动下载，可以找工具，可以写脚本——你的技能只需要接受一个本地文件夹路径作为输入。\n\n如果你在文件获取这一步有创新方案，额外加分。\n\n📦 需要提交什么\n\n姓名_C4A_方案设计.md       ← 架构 + 评审维度 + 技术选型\n姓名_C4A_skill-evaluator.skill  ← 可安装运行的技能\n姓名_C4A_评审报告.md       ← 用你的技能评审至少3份真实C4提交\n姓名_C4A_教学说明.md       ← 怎么装、怎么用\n姓名_C4A_AI日志.md         ← AI 使用记录\n姓名_C4A_拿来说明.md       ← 从 wechat-doc-mapper 拿了什么、改了什么\n🚀 起步建议\n\n1️⃣ 下载并安装 wechat-doc-mapper.skill（群文件里有） 2️⃣ 运行一遍，理解它怎么工作 3️⃣ 读它的代码（SKILL.md + wechat_doc_mapper.py + challenges.yaml） 4️⃣ 重新读 C4.md，把四条件翻译成可检测的信号 5️⃣ 开始改造\n\n详细规范见 C4A.md（群文件里下载）。\n\n🏆 首个提交可运行且正确评审至少 3 份真实 C4 提交的同学，直接获得 C4 最高评级。\n\n先交比不交强。Level 1 也是成果。\n\n有问题直接群里问 🚀",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:35:12",
+    "content": "[文件]C4A.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:35:23",
+    "content": "[文件]C4A_群消息.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:35:34",
+    "content": "[文件]c4a-skill-evaluator-starter.zip",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:58:45",
+    "content": "📣 Elite20 同学们：\n新挑战发布——C4B：公众号文章生成技能\n\n🤔 这是什么\n给你一个 starter kit（微信公众号文章转换工具），你的任务是：\n\n用 skill-creator 技能把它改造成你自己的版本\n用你的技能生成一篇真实的公众号文章\n发布到微信公众号 → 把链接分享到群里\n\n完成 C4B 满足 **C4（技能分享）**最高要求，发布的文章可计入 **C7（内容传播）**首篇产出。\n\n📦 Starter Kit 包含什么\n下载群里的 c4b-wechat-publisher-starter.zip，解压后：\nc4b-wechat-publisher-starter/\n├── SKILL.md                      ← 技能说明（你要改造这个）\n├── scripts/\n│   └── convert_to_wechat.py      ← 转换脚本（md/docx → 公众号 HTML）\n├── references/\n│   ├── wechat_styles.md           ← 样式参考\n│   └── wechat_restrictions.md     ← 公众号 HTML 限制规则\n└── examples/\n    ├── sample_article.md          ← 示例输入\n    └── sample_output.html         ← 示例输出\n已有能力： 读 Markdown / Word → 过滤违规标签 → 加 inline CSS → 输出可粘贴 HTML\n缺少什么（你的机会）： 主题系统、callout框、目录生成、数学公式、中文排版优化、页脚版权……\n\n⚡ 核心要求：必须用 skill-creator\n对 Claude 说：\n\n\"帮我用 skill-creator 改造这个 WeChat 公众号技能，我想加入 [主题系统/callout框/目录/...]\"\n\nskill-creator 会引导你完成：定义目标 → 设计边界 → 写 SKILL.md → 测试 → 迭代\n\n🎯 四级任务\n级别做什么关键产出🥉 Level 1跑通 starter kit + 微调样式能工作的转换器🥈 Level 2用 skill-creator 新增 2+ 能力定制版技能🥇 Level 3发布一篇真实公众号文章文章链接💎 Level 4完整发布流水线 + 多格式输出内容工厂\n\n📎 需要提交什么\n姓名_C4B_wechat-publisher.skill  ← 你的定制技能\n姓名_C4B_文章链接.md              ← 公众号文章 URL + 截图\n姓名_C4B_文章源文件.md            ← 转换前的原始内容\n姓名_C4B_output.html             ← 技能生成的 HTML\n姓名_C4B_教学说明.md              ← 怎么用你的技能\n姓名_C4B_AI日志.md                ← 含 skill-creator 使用过程\n姓名_C4B_拿来说明.md              ← 从 starter kit 改了什么\n\n🏆 首个发布合格公众号文章并附上可工作技能的同学，直接获得 C4 最高评级 + C7 首篇计入。\n没有公众号？注册一个个人号（免费，10 分钟）。或找同学联合发布。\n详细规范见 C4B.md（群文件里下载）。\n先跑通 starter kit 再说。有问题群里问 🚀",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:58:48",
+    "content": "[文件]C4B.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:58:49",
+    "content": "[文件]C4B_群消息.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T00:58:51",
+    "content": "[文件]c4b-wechat-publisher-starter.zip",
+    "status": "received"
+  },
+  {
+    "student": "墨圆",
+    "challenge": "C1",
+    "timestamp": "2026-04-06T09:03:57",
+    "content": "佟博士请问c1c2c3在哪？",
+    "status": "received"
+  },
+  {
+    "student": "肖福军Ethan",
+    "challenge": "C1",
+    "timestamp": "2026-04-06T09:15:46",
+    "content": "去前面文档找下。C1，C2已有同学完成。",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-06T10:12:29",
+    "content": "@墨圆 C1-C3在这里[引用 墨圆：佟博士请问c1c2c3在哪？]",
+    "status": "received"
+  },
+  {
+    "student": "德泰🇨🇳",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T10:33:38",
+    "content": "[文件]李华_C4B.rar",
+    "status": "received"
+  },
+  {
+    "student": "德泰🇨🇳",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T10:37:17",
+    "content": "[文件]李华_C4B.zip",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C1",
+    "timestamp": "2026-04-06T14:00:33",
+    "content": "[文件]ShiYuxuan_C1探索之旅.docx",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C1",
+    "timestamp": "2026-04-06T14:00:33",
+    "content": "[文件]ShiYuxuan_C1实操版.docx",
+    "status": "received"
+  },
+  {
+    "student": "hehej",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T14:28:48",
+    "content": "这是我的C4技能——github-repo-init。在终端输入 python repo_init.py 你的仓库名 就能自动生成C5项目骨架并创建GitHub仓库。欢迎大家试用和反馈！",
+    "status": "received"
+  },
+  {
+    "student": "hehej",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T14:28:49",
+    "content": "[文件]Zhuruoyi_C4_教学说明.md",
+    "status": "received"
+  },
+  {
+    "student": "hehej",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T14:28:50",
+    "content": "[文件]Zhuruoyi_C4_AI⽇志.md",
+    "status": "received"
+  },
+  {
+    "student": "hehej",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T14:28:51",
+    "content": "[文件]Zhuruoyi_C4_github-repo-init.skill",
+    "status": "received"
+  },
+  {
+    "student": "hehej",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T14:28:51",
+    "content": "[文件]Zhuruoyi_C4_skill说明.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T14:36:30",
+    "content": "Great! 大家要学会推销自己的产品- skill，文章，项目，心得。只有自己给别人创造价值才能成功！会分享是第一步[强][强][引用 hehej：这是我的C4技能——github-repo-init。在终端输入 python repo_init.py 你的仓库名 就能自动生成C5项目骨架并创建GitHub仓库。欢迎大家试用和反馈！]",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T15:27:22",
+    "content": "[文件]c4c-homework-solver-starter-public-v4.1.zip",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T15:28:59",
+    "content": "[文件]C4C.md",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T15:50:12",
+    "content": "[文件]C4C.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T16:01:35",
+    "content": "📣 Elite20 同学们：\n\n新挑战发布——**C4C：作业自动求解与排版**\n\n-----\n\n🤔 这是什么\n\n给你一个 **starter kit**（SymPy 求解器 + LaTeX 模板），当前已在 **Claude Code** 上跑通并通过 Berkeley 真实试卷验证。你的任务是：\n\n1. **用国产大模型复现** starter kit 的 5 步流水线（摄入→解析→求解→排版→编译），推荐 **Qwen 3.6** 或 **Kimi 2.5**\n1. starter kit 目前仅覆盖**微积分极限**部分——你需要**扩展到其他学科领域**（线性代数、微分方程、大学物理等）\n1. 用真实作业生成**可提交的 PDF** → 截图发群里\n\n> ⚠️ **核心要求：不是直接用 Claude Code 跑 starter kit，而是把同样的能力迁移到国产模型上实现。** 这才是真正的技能锻炼。\n\n完成 C4C 满足 **C4（技能分享）**最高要求。若将代码上传至 GitHub 公开 repo（含 README），可同时计入 **C5（GitHub Repository）**。\n\n-----\n\n📊 Claude 基线：已经做到什么\n\nStarter kit 在 Claude Code 上已通过 **Berkeley Math 1A** 真实试卷验证：\n\n|测试集        |领域         |正确数      |准确率      |\n|-----------|-----------|---------|---------|\n|Worksheet 3|切线 & ε-δ 定义|8/8      |**100%** |\n|Worksheet 4|极限         |9/10     |**90%**  |\n|**合计（核心域）**|**微积分极限**  |**17/18**|**94.4%**|\n|进阶挑战题      |积分、优化、组合、物理|2/5 自动   |**40%**  |\n\n\n> 微积分极限域内准确率 **94.4%**——这是你要用国产模型追平或超越的基线。域外进阶题仅 40%——这是你要扩展的方向。\n\n-----\n\n📦 Starter Kit 包含什么\n\n下载群里的 `c4c-homework-solver-starter.zip`，解压后：\n\n```\nc4c-homework-solver-starter/\n├── SKILL.md                      ← 技能说明\n├── scripts/\n│   ├── ingest.py                 ← Stage 1: 文档摄入（Markdown→结构化文本）\n│   ├── parse_problems.py         ← Stage 2: 题目解析（识别题号+公式+类型）\n│   ├── solve.py                  ← Stage 3: SymPy 求解（微积分+线代+方程）\n│   ├── render_latex.py           ← Stage 4: LaTeX 生成（专业排版）\n│   └── pipeline.py               ← 一键跑通 Stage 1-5\n├── references/\n│   ├── homework_template.tex     ← LaTeX 模板参考\n│   └── sympy_cheatsheet.md       ← SymPy 速查手册\n├── examples/\n│   ├── sample_homework.md        ← 英文示例作业（微积分极限，10 道题）\n│   ├── sample_homework_zh.md     ← 中文示例作业（微积分极限，10 道题）\n│   ├── sample_output.tex         ← 示例输出 LaTeX\n│   └── challenge_answers_cn.pdf  ← 进阶挑战题完整手动解答\n└── exemplar/                     ← ⭐ 真实课程作业样本（中英文双语）\n    ├── berkeley_worksheet3.*     ← Berkeley Math 1A Worksheet 3\n    ├── berkeley_worksheet4.*     ← Berkeley Math 1A Worksheet 4\n    └── validation_report.md      ← Claude 基线验证报告（17/18 = 94.4%）\n```\n\n**已有能力（Claude Code 上 94.4%）：** 读 Markdown → 识别题号+公式 → SymPy 求解微积分极限题 → LaTeX 排版\n\n**你要做的两件事：**\n\n1. **迁移：** 把上述流水线从 Claude Code 迁移到 Qwen 3.6 / Kimi 2.5 等国产模型\n1. **扩展：** 从微积分极限扩展到更多领域——线性代数、微分方程、大学物理等（目前域外仅 40%）\n\n> 💡 `exemplar/` 文件夹里有中英文双语的 Berkeley 真实试卷和验证报告，先用这些跑通你的国产模型流水线，再切换到自己的真实作业。\n\n-----\n\n⚡ 核心流程\n\n对你选择的国产大模型说：\n\n> “帮我用这个 homework solver 处理我的 [线代/物理/微分方程/…] 作业，输入文件是 [homework.pdf/md/docx]”\n\n-----\n\n🎯 四级任务\n\n|级别       |做什么                             |关键产出                      |\n|---------|--------------------------------|--------------------------|\n|🥉 Level 1|用国产模型跑通微积分极限（追平 94.4% 基线）       |能在 Qwen/Kimi 上运行的 pipeline|\n|🥈 Level 2|扩展输入格式（PDF/Word/OCR）+ 至少新增 1 个学科|多格式 + 多学科支持               |\n|🥇 Level 3|用真实作业（非微积分极限）生成正确 PDF           |真实作业 PDF                  |\n|💎 Level 4|完整系统（多学科 + 答案验证 + 步骤生成 + 模型对比）  |通用作业系统                    |\n\n-----\n\n📎 需要提交什么\n\n```\n姓名_C4C_homework-solver.skill   ← 你的定制技能（或源码 zip）\n姓名_C4C_方案设计.md              ← 架构、技术选型（说明用了哪个国产模型及原因）、目标课程\n姓名_C4C_作业原件.*               ← 你测试用的真实作业（非微积分极限领域）\n姓名_C4C_output.pdf              ← 技能生成的 PDF\n姓名_C4C_验证报告.md              ← 答案正确性对比（至少 5 题）+ 与 Claude 94.4% 基线对比\n姓名_C4C_教学说明.md              ← 怎么安装、怎么用\n姓名_C4C_AI日志.md（必须）        ← AI 使用全过程。无此项无法评审。\n姓名_C4C_拿来说明.md              ← 从 starter kit 改了什么、用了哪些库、与 Claude 版本的差异\n```\n\n-----\n\n🏆 首个用国产模型 + 非极限学科的真实作业生成正确 PDF 的同学，直接获得 C4 最高评级。\n\nStarter kit 在 Claude Code 上微积分极限域已达 **94.4%**（17/18 题）。你的挑战：**换引擎（国产模型）+ 换赛道（新学科）**。`exemplar/` 里有中英文双语真实试卷供你对比测试。\n\n详细规范见 **C4C.md**（群文件里下载）。\n\n先 `pip install sympy` 再 `python scripts/pipeline.py examples/sample_homework.md output/` 在本地跑起来理解流水线，然后开始迁移。有问题群里问 🚀",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T16:01:35",
+    "content": "[文件]C4C 群消息.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Re.",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T17:10:21",
+    "content": "这是我的C4技能-book-whisperer ,主要功能是把任意书籍转化为可交互的学习系统。\n欢迎大家使用反馈，后续还会基于更有效的学习模式来进行迭代",
+    "status": "received"
+  },
+  {
+    "student": "Re.",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T17:10:21",
+    "content": "[文件]申淑博 C4A book-whisperer.zip",
+    "status": "received"
+  },
+  {
+    "student": "小狗有什么心思",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T17:29:00",
+    "content": "[文件]赵孟焓C4C_方案设计-b4405e4362 (4).zip",
+    "status": "received"
+  },
+  {
+    "student": "小狗有什么心思",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T17:29:57",
+    "content": "C4C：作业自动求解与排版",
+    "status": "received"
+  },
+  {
+    "student": "朝露",
+    "challenge": "C3",
+    "timestamp": "2026-04-06T17:50:36",
+    "content": "[文件]FengJingwen_C3.zip",
+    "status": "received"
+  },
+  {
+    "student": "朝露",
+    "challenge": "C3",
+    "timestamp": "2026-04-06T17:50:54",
+    "content": "任务三C3[引用 朝露：<msg><appmsg appid=\"wx6618f1cfc6c132f8\" sdkver=\"0\"><title>FengJingwen_C3.zip</title><des></des><action></action><type>6</type><showtype>0</showtype><soundtype>0</soundtype><mediatagname></mediatagname><messageext></messageext><messageaction></messageaction><content>]",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C5",
+    "timestamp": "2026-04-06T17:52:27",
+    "content": "这是我的 C5 GitHub repo：https://github.com/wujy309-jpg/AI-.git，复制可访问我的仓库",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C6",
+    "timestamp": "2026-04-06T17:53:59",
+    "content": "该工具可以总结你输入的文本[引用 让我来漏一手：<msg><appmsg appid=\"wx6618f1cfc6c132f8\" sdkver=\"0\"><title>AI--main (1).zip</title><des></des><action></action><type>6</type><showtype>0</showtype><soundtype>0</soundtype><mediatagname></mediatagname><messageext></messageext><messageaction></messageaction><content>]",
+    "status": "received"
+  },
+  {
+    "student": "hehej",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T18:01:37",
+    "content": "[文件]c4作业提交 _v2.zip",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C1",
+    "timestamp": "2026-04-06T18:32:53",
+    "content": "[文件]ShiYuxuan_C1.zip",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T18:42:00",
+    "content": "C4作业，技能是 AI 自动生成 README",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T18:42:00",
+    "content": "[文件]C4_skill.zip",
+    "status": "received"
+  },
+  {
+    "student": "Sterling",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T19:10:57",
+    "content": "[文件]YinZhenyu_C4A_提交包.zip",
+    "status": "received"
+  },
+  {
+    "student": "Sterling",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T19:11:12",
+    "content": "看到群里这么多 C4 技能包，大家是不是也看花了眼？我是尹镇宇，我把 wechat-doc-mapper 升级成了 C4A 自动阅卷系统。\n\n🤖 它能做什么？ 你只需要把文件夹丢给它，它就能：\n\n秒级清点：谁交了？齐不齐？（5个文件缺一不可！）\n深度评审：IO 明确吗？代码能跑吗？有没有 Demo？\n自动排名：不仅有一张全班大榜，还会给每位同学生成个性化修改建议。\n💡 黑科技预告：我还研究出了“微信文件自动同步”方案，文件一发到群里，报告就自动出来了！\n\n欢迎大家下载自测，提交前先让机器人给你打个分，祝大家都拿最高评级！",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:29:31",
+    "content": "[文件]C4D 群消息.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:29:38",
+    "content": "📣 Elite20 同学们：\n\n新挑战发布——**C4D：本地大模型 Agent 技能**\n\n-----\n\n🤔 这是什么\n\nGoogle 刚发布了 **Gemma 4**——四款开源模型，Apache 2.0 协议，专为本地运行 + Agent 工作流设计。你的任务：\n\n1. **在你自己的设备上**下载并运行 Gemma 4\n1. 用本地模型驱动 **Agent 技能**（函数调用、结构化输出、多步推理）\n1. 生成一个**交互式地图**——展示 SIAS University 或其他有意义的地点\n1. 截图/录屏发群里证明是本地跑的\n\n> ⚠️ **不用任何云端 API。你的电脑就是 AI 服务器。**\n\n完成 C4D 满足 **C4（技能分享）**最高要求。上传 GitHub 公开 repo 可同时计入 **C5**。\n\n-----\n\n📊 Gemma 4 家族：四款模型，你跑哪个？\n\n|模型           |最低内存  |适合设备                |Ollama 命令              |\n|-------------|------|--------------------|-----------------------|\n|**E2B**      |~5 GB |手机、老笔记本             |`ollama run gemma4:e2b`|\n|**E4B**      |~5 GB |普通笔记本（推荐入门）         |`ollama run gemma4:e4b`|\n|**26B MoE**  |~18 GB|16GB+ GPU / 24GB Mac|`ollama run gemma4:26b`|\n|**31B Dense**|~20 GB|24GB+ GPU / 32GB Mac|`ollama run gemma4:31b`|\n\n\n> ⚠️ **你必须在提交中标注：跑的哪个模型 + 什么量化方式 + 什么设备。** 四款模型都支持多模态、函数调用、Agent 工作流。\n\n-----\n\n📦 快速开始\n\n```bash\n# 1. 安装 Ollama（一行命令）\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 2. 下载并运行（选适合你设备的）\nollama run gemma4:e4b\n\n# 3. 测试 Agent 能力\ncurl http://localhost:11434/v1/chat/completions \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"gemma4\",\"messages\":[\n    {\"role\":\"system\",\"content\":\"Respond in valid JSON only.\"},\n    {\"role\":\"user\",\"content\":\"List 5 landmarks near SIAS University with name, lat, lng, description\"}\n  ]}'\n\n# 4. 用输出数据生成交互式地图（pip install folium）\n```\n\n不想用命令行？下载 **LM Studio**（图形界面），搜索 Gemma 4，一键下载一键跑。\n\n-----\n\n🎯 四级任务\n\n|级别       |做什么                          |关键产出              |\n|---------|-----------------------------|------------------|\n|🥉 Level 1|本地跑通 Gemma 4 + 基本对话          |运行截图（含模型名+设备信息）   |\n|🥈 Level 2|Agent 函数调用 + 生成交互式地图         |地图 HTML + 完整代码    |\n|🥇 Level 3|完整 Agent 技能包（多工具/多轮/视觉）      |可复用技能包 + 演示录屏     |\n|💎 Level 4|多模型对比 + 多设备适配 + uncensored 模型|技术报告 + GitHub repo|\n\n-----\n\n🔥 加分项\n\n- **Uncensored 模型：** 运行社区去审查版本，对比默认模型的任务完成率差异\n- **多设备适配：** 手机、笔记本、台式机分别跑通\n- **量化对比：** Q4 vs Q8 vs FP16 的质量/速度权衡报告\n\n-----\n\n📎 需要提交什么\n\n```\n姓名_C4D_方案设计.md              ← 设备信息、选了哪个模型及原因\n姓名_C4D_agent-skill/             ← Agent 技能代码\n姓名_C4D_map.html                 ← 交互式地图\n姓名_C4D_output_screenshots/      ← 运行截图（模型名+设备+推理速度）\n姓名_C4D_验证报告.md              ← 模型输出质量 + 性能数据\n姓名_C4D_教学说明.md              ← 怎么安装、怎么复现\n姓名_C4D_AI日志.md（必须）        ← 无此项无法评审\n姓名_C4D_拿来说明.md              ← 用了哪些库、参考了什么\n```\n\n-----\n\n🏆 **首个完成 Level 2 的非计算机专业同学，直接获得 C4 最高评级。**\n\nC4D 不只是技术挑战——它证明**任何专业**的学生都能在自己的设备上部署 AI Agent。金融、设计、教育、医学——你都应该能自己跑模型。\n\n详细规范见 **C4D.md**（群文件里下载）。\n\n云端 AI 是租来的。本地 AI 是你拥有的。先 `ollama run gemma4:e4b` 跑起来 🚀",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:30:18",
+    "content": "[文件]C4D.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:34:50",
+    "content": "📣 Elite20 同学们：\n\n新挑战发布——**C4D：本地大模型 Agent 技能**\n\n-----\n\n🤔 这是什么\n\nGoogle 刚发布了 **Gemma 4**——四款开源模型，Apache 2.0 协议，专为本地运行 + Agent 工作流设计。你的任务：\n\n1. **在你自己的设备上**下载并运行 Gemma 4\n1. 用本地模型驱动 **Agent 技能**（函数调用、结构化输出、多步推理）\n1. 生成一个**交互式地图**——展示 SIAS University 或其他有意义的地点\n1. 截图/录屏发群里证明是本地跑的\n\n> ⚠️ **不用任何云端 API。你的电脑就是 AI 服务器。**\n\n完成 C4D 满足 **C4（技能分享）**最高要求。上传 GitHub 公开 repo 可同时计入 **C5**。\n\n-----\n\n📊 Gemma 4 家族：四款模型，你跑哪个？\n\n|模型           |最低内存  |适合设备                |Ollama 命令              |\n|-------------|------|--------------------|-----------------------|\n|**E2B**      |~5 GB |手机、老笔记本             |`ollama run gemma4:e2b`|\n|**E4B**      |~5 GB |普通笔记本（推荐入门）         |`ollama run gemma4:e4b`|\n|**26B MoE**  |~18 GB|16GB+ GPU / 24GB Mac|`ollama run gemma4:26b`|\n|**31B Dense**|~20 GB|24GB+ GPU / 32GB Mac|`ollama run gemma4:31b`|\n\n\n> ⚠️ **你必须在提交中标注：跑的哪个模型 + 什么量化方式 + 什么设备。** 四款模型都支持多模态、函数调用、Agent 工作流。\n\n-----\n\n📦 快速开始\n\n```bash\n# 1. 安装 Ollama（一行命令）\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# 2. 下载并运行（选适合你设备的）\nollama run gemma4:e4b\n\n# 3. 测试 Agent 能力\ncurl http://localhost:11434/v1/chat/completions \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"gemma4\",\"messages\":[\n    {\"role\":\"system\",\"content\":\"Respond in valid JSON only.\"},\n    {\"role\":\"user\",\"content\":\"List 5 landmarks near SIAS University with name, lat, lng, description\"}\n  ]}'\n\n# 4. 用输出数据生成交互式地图（pip install folium）\n```\n\n不想用命令行？下载 **LM Studio**（图形界面），搜索 Gemma 4，一键下载一键跑。\n\n-----\n\n🎯 四级任务\n\n|级别       |做什么                          |关键产出              |\n|---------|-----------------------------|------------------|\n|🥉 Level 1|本地跑通 Gemma 4 + 基本对话          |运行截图（含模型名+设备信息）   |\n|🥈 Level 2|Agent 函数调用 + 生成交互式地图         |地图 HTML + 完整代码    |\n|🥇 Level 3|完整 Agent 技能包（多工具/多轮/视觉）      |可复用技能包 + 演示录屏     |\n|💎 Level 4|多模型对比 + 多设备适配 + uncensored 模型|技术报告 + GitHub repo|\n\n-----\n\n🔥 加分项\n\n- **Uncensored 模型：** 运行社区去审查版本，对比默认模型的任务完成率差异\n- **多设备适配：** 手机、笔记本、台式机分别跑通\n- **量化对比：** Q4 vs Q8 vs FP16 的质量/速度权衡报告\n\n-----\n\n📎 需要提交什么\n\n```\n姓名_C4D_方案设计.md              ← 设备信息、选了哪个模型及原因\n姓名_C4D_agent-skill/             ← Agent 技能代码\n姓名_C4D_map.html                 ← 交互式地图\n姓名_C4D_output_screenshots/      ← 运行截图（模型名+设备+推理速度）\n姓名_C4D_验证报告.md              ← 模型输出质量 + 性能数据\n姓名_C4D_教学说明.md              ← 怎么安装、怎么复现\n姓名_C4D_AI日志.md（必须）        ← 无此项无法评审\n姓名_C4D_拿来说明.md              ← 用了哪些库、参考了什么\n```\n\n-----\n\n🏆 **首个完成 Level 2 的非计算机专业同学，直接获得 C4 最高评级。**\n\nC4D 不只是技术挑战——它证明**任何专业**的学生都能在自己的设备上部署 AI Agent。金融、设计、教育、医学——你都应该能自己跑模型。\n\n详细规范见 **C4D.md**（群文件里下载）。\n\n云端 AI 是租来的。本地 AI 是你拥有的。先 `ollama run gemma4:e4b` 跑起来 🚀",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:34:50",
+    "content": "[文件]C4D 群消息.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:34:50",
+    "content": "[文件]C4D.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:42:25",
+    "content": "📣 **C4D 补充说明——简化核心要求**\n\n-----\n\n同学们，C4D 的核心要求比你想的更简单：\n\n**✅ 三步完成 C4D：**\n\n1. **本地跑通 Gemma 4：** 在你的电脑、iPhone 或 Android 上运行 Gemma 4，演示基本的大模型操作（对话、生成文本、回答问题）——截图证明即可\n1. **写一篇公众号文章：** 用 **C4B 技能**（WeChat 文章发布流水线）把你的体验写成公众号文章，**公开发布**，并把链接发到群里\n1. **附上 AAR（复盘报告）：** 每项任务必须包含一个简短的 After-Action Review：\n- 🎯 **我做了什么**（What I did）\n- 📚 **我学到了什么**（What I learned）\n- ✅ **我怎么验证的**（How I validated）\n\n> 💡 不需要写代码生成地图、不需要做 Agent 函数调用——那些是加分项。**跑通模型 + 发公众号 + 写 AAR = 完成 C4D。**\n\n-----\n\n**📎 提交清单：**\n\n```\n姓名_C4D_运行截图.*               ← 本地/手机运行 Gemma 4 的截图（含模型名+设备）\n姓名_C4D_公众号链接.txt           ← 你发布的公众号文章链接\n姓名_C4D_AAR.md                   ← 复盘报告（做了什么/学了什么/怎么验证的）\n姓名_C4D_AI日志.md（必须）        ← AI 使用全过程\n```\n\n**地图生成、Agent 技能、uncensored 模型对比**——这些都是**加分项**，做了更好，不做不影响完成 C4D。\n\n先跑起来，再写文章，最后复盘。有问题群里问 🚀",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T20:45:44",
+    "content": "[文件]C4D 补充说明.pdf",
+    "status": "received"
+  },
+  {
+    "student": "小姜博.",
+    "challenge": "C1",
+    "timestamp": "2026-04-06T20:53:41",
+    "content": "[文件]ZhangYibo_C1.zip",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C5",
+    "timestamp": "2026-04-06T21:05:03",
+    "content": "[文件]C5A.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C5",
+    "timestamp": "2026-04-06T21:06:10",
+    "content": "[文件]C5A 群消息.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C6",
+    "timestamp": "2026-04-06T21:12:35",
+    "content": "[文件]C6A.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C6",
+    "timestamp": "2026-04-06T21:13:49",
+    "content": "[文件]C6A 群消息.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C3",
+    "timestamp": "2026-04-06T21:22:37",
+    "content": "[文件]C3C.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C3",
+    "timestamp": "2026-04-06T21:23:31",
+    "content": "[文件]C3C 群消息.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C3",
+    "timestamp": "2026-04-06T21:27:37",
+    "content": "📣 Elite20 同学们：\n\n新挑战发布——**C3C：双人协作与技能迁移**\n\n-----\n\n🤔 这是什么\n\n找一个搭档，**互相教会对方原本不会的东西**，然后一起完成一个任何一方单独做不到的项目。\n\n**三条硬规则：**\n\n1. ⚠️ **至少一人必须是非计算机专业**\n1. ⚠️ **必须有知识迁移**——谁教了谁什么，要有记录\n1. ⚠️ **单独做不到**——必须说明为什么没有搭档就完不成\n\n> 💡 “你写代码我写文档”不算协作。“你教我写代码、我教你做需求分析”才算。\n\n-----\n\n💡 项目灵感\n\n|组合     |做什么          |CS 教      |非CS 教 |\n|-------|-------------|----------|------|\n|CS + 金融|Python 股票数据分析|编程/可视化    |财务指标含义|\n|CS + 教育|学科知识问答 Agent |API/prompt|教学设计  |\n|CS + 设计|AI 品牌方案 + 网站 |HTML/部署   |设计原则  |\n\n也可以**联合完成一个已有挑战**（C4C / C4D / C5A / C6A），只要满足知识迁移要求。\n\n-----\n\n🎯 四级任务\n\n|级别       |做什么                   |关键产出         |\n|---------|----------------------|-------------|\n|🥉 Level 1|组队 + 技能自画像 + 协作方案     |方案文档         |\n|🥈 Level 2|至少 2 次教学 + 学习笔记 + 联合产出|项目成果 + 教学记录  |\n|🥇 Level 3|双向迁移 + 独立能力验证 + 前后对比  |能力对比证据       |\n|💎 Level 4|提炼协作方法论 + 模板 + 公开分享   |方法论文档 + 公众号文章|\n\n-----\n\n📎 两人联合提交\n\n```\n组名_C3C_协作方案.md               ← 谁和谁、各自背景、为什么单独做不了\n组名_C3C_技能画像_姓名A.md        ← 各自会什么/想学什么/能教什么\n组名_C3C_技能画像_姓名B.md\n组名_C3C_教学记录/                 ← 截图/录屏/聊天记录（至少 2 次）\n组名_C3C_学习笔记_姓名A.md        ← 学了什么/卡在哪/怎么突破\n组名_C3C_学习笔记_姓名B.md\n组名_C3C_联合产出/                 ← 项目成果\n组名_C3C_前后对比.md               ← 学之前 vs 学之后\n组名_C3C_AAR.md                    ← 联合复盘\n组名_C3C_AI日志.md（必须）         ← 无此项无法评审\n```\n\n组名用两人拼音：如 `zhangsan-lisi_C3C_...`\n\n-----\n\n**核心评审：** 知识迁移证据（30%）+ 联合产出质量（25%）+ 不可独立完成性（20%）\n\n详细规范见 **C3C.md**（群文件里下载）。\n\n教学是最好的学习。找一个和你完全不同的人，一起做一件你们各自做不到的事 🚀",
+    "status": "received"
+  },
+  {
+    "student": "Sterling",
+    "challenge": "C5",
+    "timestamp": "2026-04-06T21:41:48",
+    "content": "[文件]YinZhenyu_C5A_Submission.zip",
+    "status": "received"
+  },
+  {
+    "student": "陈万康",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T22:47:40",
+    "content": "[文件]陈万康_C4C_提交材料.zip",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C4",
+    "timestamp": "2026-04-06T23:31:36",
+    "content": "[文件]Niubaokang_C4_windows-ipv6-fix.zip",
+    "status": "received"
+  },
+  {
+    "student": "墨圆",
+    "challenge": "C3",
+    "timestamp": "2026-04-07T10:52:04",
+    "content": "我是非计算机专业的，有谁可以和我一起完成c3c吗？",
+    "status": "received"
+  },
+  {
+    "student": "Joe 趙",
+    "challenge": "C1",
+    "timestamp": "2026-04-07T10:54:39",
+    "content": "这是我的C1翻译方法说明，欢迎反馈",
+    "status": "received"
+  },
+  {
+    "student": "Joe 趙",
+    "challenge": "C1",
+    "timestamp": "2026-04-07T10:54:40",
+    "content": "[文件]ZhaoGongzuo_C1.zip",
+    "status": "received"
+  },
+  {
+    "student": "zack",
+    "challenge": "C3",
+    "timestamp": "2026-04-07T11:01:15",
+    "content": "c3c的作业有时间限制吗[嘿哈]",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T12:56:00",
+    "content": "C4D运行结果，本地已跑通Gemma 4",
+    "status": "received"
+  },
+  {
+    "student": "Sterling",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T14:04:31",
+    "content": "[文件]YinZhenyu_C4D_.zip",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T16:18:29",
+    "content": "[文件]ShiYuxuan_C2Latex.zip",
+    "status": "received"
+  },
+  {
+    "student": "Sterling",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T17:17:09",
+    "content": "[文件]YinZhenyu_C4D_Final_Fixed.zip",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T17:25:48",
+    "content": "@μ @愤怒的公牛 When did you learn LaTeX? When was the first time that you have successfully submitted a paper before the C2 challenge?[引用 愤怒的公牛：[链接]]",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T18:51:50",
+    "content": "[文件]ShiYuxuan_C4D_Gemma4.zip",
+    "status": "received"
+  },
+  {
+    "student": "陈万康",
+    "challenge": "C3",
+    "timestamp": "2026-04-07T19:37:38",
+    "content": "[文件]陈万康和孙正浩C3C双人协作与技能迁移.zip",
+    "status": "received"
+  },
+  {
+    "student": "陈万康",
+    "challenge": "C6",
+    "timestamp": "2026-04-07T19:41:53",
+    "content": "本次项目由我和队友共同完成，我们根据各自的技能背景明确分工，各司其职、高效配合。在协作过程中，我们互相教学、共同攻克难点，充分发挥了各自的优势，弥补了彼此的不足，最终顺利完成了全部交付任务。\n通过这次合作，我们都深刻体会到了团队协作的重要性：独自完成项目时难免有局限，而双人协作能整合双方能力，大幅提升效率、拓展思路。同时，我们也在沟通、配合中提升了自己的协作能力，收获了宝贵的合作经验[引用 陈万康-软件工程-大一：<msg><appmsg appid=\"wx6618f1cfc6c132f8\" sdkver=\"0\"><title>陈万康和孙正浩C3C双人协作与技能迁移.zip</title><des></des><action></action><type>6</type><showtype>0</showtype><soundtype>0</soundtype><mediatagname></mediatagname><messageext></messageext><messageaction></messageaction><content>]",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C1",
+    "timestamp": "2026-04-07T20:21:36",
+    "content": "[文件]ZengYiman_C1_CS146S_offline.zip",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C1",
+    "timestamp": "2026-04-07T20:21:37",
+    "content": "[文件]ZengYiman_C1_翻译方法_含AI日志.md",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T20:22:24",
+    "content": "这是我的 C2 论文提交（.tex + .pdf + AI日志），框架基于 Generate-Specify-Verify 三层结构，用 ProofIR 作为中间表示，Python + SymPy 实现了验证器，并在偶数平方定理上完成了正确/错误证明的检测。欢迎反馈",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T20:22:25",
+    "content": "[文件]zengyiman_C2_paper.pdf",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T20:22:26",
+    "content": "[文件]zengyiman_C2_paper.tex",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T20:22:27",
+    "content": "[文件]zengyiman_C2_AI日志.txt",
+    "status": "received"
+  },
+  {
+    "student": "陈万康",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T20:47:07",
+    "content": "[文件]ChenWankang_C4D.zip",
+    "status": "received"
+  },
+  {
+    "student": "陈万康",
+    "challenge": "C6",
+    "timestamp": "2026-04-07T20:47:19",
+    "content": "设备信息\n设备型号： 机械革命 激光X（笔记本）\nCPU： Intel Core i7\n内存： 15.7 GB RAM\n存储： SSD NVMe\nGPU： NVIDIA GeForce RTX 5070 Laptop GPU\n专用显存：8.0 GB\n总 GPU 内存：15.9 GB\n操作系统： Windows 11\n模型：gemma4:e2b[引用 陈万康-软件工程-大一：<msg><appmsg appid=\"wx6618f1cfc6c132f8\" sdkver=\"0\"><title>ChenWankang_C4D.zip</title><des></des><action></action><type>6</type><showtype>0</showtype><soundtype>0</soundtype><mediatagname></mediatagname><messageext></messageext><messageaction></messageaction><content>]",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C3",
+    "timestamp": "2026-04-07T20:56:33",
+    "content": "@陈万康-软件工程-大一 应该是本次挑战第一位提交Artifact的同学，虽然首发没有完全符合要求，但快速回复更新，完全体现了AI+X的态度和精神，所以应该是第一位直通车录取的同学，而且在后续的C3C组队中仍然保持这种开放共赢精神，可喜可贺[强][强][引用 陈万康-软件工程-大一：[链接]]",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T21:19:19",
+    "content": "尝试安卓端C4D使用C4B，最终失败结果分享",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T21:33:17",
+    "content": "For students interested in C2 challenge, please read this article and share your thoughts here.",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T21:46:37",
+    "content": "Also, you can use the C4B wechat-html skill to generate your C2 paper explanation article in a similar format and the public article here. @张浩，信管1班，大三 @史雨萱_软件工程_大一 @曾怡嫚 2025级 计算机科学与技术",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T21:51:01",
+    "content": "收到老师 我会用C4B的wechat-html技能，把我的C2论文整理成公众号推文，完成后发到群里",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T22:35:08",
+    "content": "C2[引用 佟佳睿，智能系统与科学专业，博士：For students interested in C2 challenge, please read this article and share your thoughts here.]",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-07T23:03:25",
+    "content": "[文件]Elite20 C2 早期成果速报.pdf",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C4",
+    "timestamp": "2026-04-07T23:41:44",
+    "content": "再次尝试安卓手机跑Gemma + 热点API + 电脑OpenClaw，以此完成C4D C4B任务，结果失败",
+    "status": "received"
+  },
+  {
+    "student": "愤怒的公牛",
+    "challenge": "C2",
+    "timestamp": "2026-04-08T00:45:01",
+    "content": "[文件]ZhangHao_C2_wechat_article(3).html",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-08T20:22:12",
+    "content": "参加C2论文投稿的同学可参考",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C2",
+    "timestamp": "2026-04-08T21:22:43",
+    "content": "[文件]ShiYuxuan_C2_Latex (1).zip",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T00:55:06",
+    "content": "Challenge C10H：安装并驾驭 Hermes Agent（Install & Master Hermes Agent）\n\n🔥 你的第一个真正的 AI 智能体——不是聊天机器人，是一个会学习、会记忆、会跨平台工作的数字分身。\nYour first real AI agent — not a chatbot, but a self-improving digital twin that learns, remembers, and works across platforms.",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T01:03:03",
+    "content": "[文件]C10H 群消息.pdf",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T01:05:15",
+    "content": "[文件]C10H.pdf",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C2",
+    "timestamp": "2026-04-09T01:59:50",
+    "content": "[文件]zengyiman_C2_paper_final.pdf",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C4",
+    "timestamp": "2026-04-09T02:00:57",
+    "content": "[文件]zengyiman_C4B.zip",
+    "status": "received"
+  },
+  {
+    "student": "dao",
+    "challenge": "C2",
+    "timestamp": "2026-04-09T03:07:40",
+    "content": "[文件]zengyiman_C2_paper_final.pdf",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T08:51:49",
+    "content": "C10H完成部署",
+    "status": "received"
+  },
+  {
+    "student": "朝露",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T12:24:20",
+    "content": "[文件]冯静雯_C1_CS146S_offline.zip",
+    "status": "received"
+  },
+  {
+    "student": "朝露",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T12:26:30",
+    "content": "[文件]FengJingwen_C1_CS146S_offline原文.zip",
+    "status": "received"
+  },
+  {
+    "student": "朝露",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T12:26:31",
+    "content": "[文件]FengJingwen_C1_CS146S_offline中文.zip",
+    "status": "received"
+  },
+  {
+    "student": "朝露",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T12:26:37",
+    "content": "[文件]FengJingwen_C1_翻译方法说明与AI生成日志.md",
+    "status": "received"
+  },
+  {
+    "student": "朝露",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T12:26:58",
+    "content": "任务一，C1重新整理的",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C1",
+    "timestamp": "2026-04-09T13:21:44",
+    "content": "[文件]Niubaokang-C10H.zip",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C4",
+    "timestamp": "2026-04-09T18:50:40",
+    "content": "这是我的 C4 技能Markdown 转 PDF 转换器，可以将Markdown 文档转换为 PDF 格式",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C4",
+    "timestamp": "2026-04-09T18:51:17",
+    "content": "C4",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C4",
+    "timestamp": "2026-04-09T21:42:11",
+    "content": "[文件]ShiYuxuan_C4B_skill升级（wechat-publisher.skill）.zip",
+    "status": "received"
+  },
+  {
+    "student": "墨圆",
+    "challenge": "C3",
+    "timestamp": "2026-04-10T12:44:13",
+    "content": "这是我在c3c中的工作内容，当时时间太紧张了，我就说了个大概，下面是补充的",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C1",
+    "timestamp": "2026-04-10T14:31:36",
+    "content": "[文件]Niubaokang-C10H_最后正确的实操步骤-方便实操复刻.md",
+    "status": "received"
+  },
+  {
+    "student": "刘婷婷",
+    "challenge": "C4",
+    "timestamp": "2026-04-10T16:49:32",
+    "content": "这个是我的C4技能，任务管理技能，可以帮助用户创建、管理和跟踪任务，提高工作效率和组织能力",
+    "status": "received"
+  },
+  {
+    "student": "刘婷婷",
+    "challenge": "C4",
+    "timestamp": "2026-04-10T16:49:32",
+    "content": "[文件]liutingting_C4.zip",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C6",
+    "timestamp": "2026-04-10T17:53:40",
+    "content": "https://wujy309-jpg.github.io/c6-ai-summary/",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C6",
+    "timestamp": "2026-04-10T17:55:59",
+    "content": "我感觉C6挺有意思，这是我用GitHub部署的网站，但是因为我没有token，所以没有使用里面的功能[白眼]",
+    "status": "received"
+  },
+  {
+    "student": "吴嘉宇",
+    "challenge": "C6",
+    "timestamp": "2026-04-10T17:56:14",
+    "content": "需要梯子打开[引用 吴嘉宇 24级 大数据应用开发2班：https://wujy309-jpg.github.io/c6-ai-summary/]",
+    "status": "received"
+  },
+  {
+    "student": "安",
+    "challenge": "C1",
+    "timestamp": "2026-04-10T22:11:31",
+    "content": "C10H，Hermes成功接入飞书\n通过创建飞书机器人+管理员终端的Hermes\n我最初尝试通过 hermes gateway setup去手动配置链接，但是在最后一步每次都被系统强行终止，我没有找到很好的解决办法，豆包和deepseek在这种跨系统的操作里给出的几乎所以方案全都失败。所以最后我选择在管理员终端启动hermes,让它自己找出自己的问题然后去解决，中间只有一些权限和信息需要补充，最终经过1小时43分钟完成配置",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C1",
+    "timestamp": "2026-04-10T22:12:58",
+    "content": "[强]@牛保康25级人工智能2班 把整体流程整成一个Skill[引用 牛保康25级人工智能2班：C10H，Hermes成功接入飞书 通过创建飞书机器人+管理员终端的Hermes 我最初尝试通过 hermes gateway setup去手动配置链接，但是在最后一步每次都被系统强行终止，我没有找到很好的解决办法，豆包和deepseek在这种跨系统的操作里给出的几乎所以方案全都失败。所以最后我选择在管理员终端启动hermes,让它自己找出自己的问题然后去解决，中间只有一些权限和信息需要补充，最终经过1小时43分钟完成配置]",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C2",
+    "timestamp": "2026-04-11T20:02:50",
+    "content": "[文件]ShiYuxuan_C2A_C9.zip",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C2",
+    "timestamp": "2026-04-11T20:04:36",
+    "content": "[文件]ShiYuxuan_C2A_C9_一些小测试.zip",
+    "status": "received"
+  },
+  {
+    "student": "μ",
+    "challenge": "C2",
+    "timestamp": "2026-04-11T20:10:01",
+    "content": "这是我的 C2A 提案，选择了 Track 2（元认知），欢迎反馈。",
+    "status": "received"
+  },
+  {
+    "student": "Richard",
+    "challenge": "C2",
+    "timestamp": "2026-04-12T10:34:47",
+    "content": "C2G 挑战 - Parameter Golf",
+    "status": "received"
+  }
+]

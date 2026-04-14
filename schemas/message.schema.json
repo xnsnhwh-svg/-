@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Message Schema",
+  "type": "object",
+  "properties": {
+    "msgid": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "sender": {
+      "type": "object",
+      "properties": {
+        "wechatid": { "type": "string" },
+        "nickname": { "type": "string" }
+      }
+    },
+    "type": { "enum": ["text", "image", "file", "voice", "link", "system"] },
+    "content": { "type": "string" }
+  },
+  "required": ["msgid", "timestamp", "sender", "type", "content"]
+}

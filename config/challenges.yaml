@@ -1,0 +1,27 @@
+# Elite20 挑战定义
+
+challenges:
+  - id: C1
+    name_cn: 数据采集与清洗
+    keywords: ["采集", "清洗", "1688", "数据包"]
+  - id: C2
+    name_cn: 数据分析与可视化
+    keywords: ["看板", "分析", "表格", "可视化"]
+  - id: C3
+    name_cn: 微信群管理与参与
+    keywords: ["社群", "管理", "运营", "活跃度"]
+  - id: C4
+    name_cn: 技能分享与沉淀
+    keywords: ["分享", "沉淀", "技能", "SKILL"]
+  - id: C5
+    name_cn: GitHub 协作
+    keywords: ["git", "github", "pull", "push", "仓库"]
+  - id: C6
+    name_cn: 可视化面板
+    keywords: ["Dashboard", "面板", "数据大屏"]
+  - id: C7
+    name_cn: 智能助手进阶
+    keywords: ["Agent", "助手", "自动化"]
+  - id: C8
+    name_cn: 微信群班级管理 Agent
+    keywords: ["C8", "挑战", "班级管理"]

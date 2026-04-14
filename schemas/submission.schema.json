@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Submission Schema",
+  "type": "object",
+  "properties": {
+    "student": { "type": "string" },
+    "challenge": { "type": "string" },
+    "timestamp": { "type": "string" },
+    "status": { "enum": ["received", "graded", "resubmit"] }
+  },
+  "required": ["student", "challenge", "status"]
+}
